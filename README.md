@@ -3,6 +3,7 @@
 This is the official repository for the paper:
 
 > **DUP: Detection-guided Unlearning for Backdoor Purification in Language Models**
+> Man Hu, Yahui Ding, Yatao Yang, Liangyu Chen, Yanhao Jia, Shuai Zhao. AAAI 2026. [[Paper]](https://doi.org/10.1609/aaai.v40i37.40366) [[arXiv]](https://arxiv.org/abs/2508.01647)
 
 DUP introduces a unified framework that combines feature-based anomaly detection with parameter-efficient unlearning to remove backdoors from pre-trained language models. It is effective across both traditional PLMs and modern LLMs, including BERT, BART, LLaMA 3B, and Qwen 3B.
 
@@ -94,3 +95,19 @@ python demo_unlearning.py
 └── README.md                    # Project documentation
 ```
 
+---
+
+## Citation
+
+```bibtex
+@inproceedings{hu2026dup,
+  title     = {DUP: Detection-guided Unlearning for Backdoor Purification in Language Models},
+  author    = {Hu, Man and Ding, Yahui and Yang, Yatao and Chen, Liangyu and Jia, Yanhao and Zhao, Shuai},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {40},
+  number    = {37},
+  pages     = {31059--31067},
+  year      = {2026},
+  doi       = {10.1609/aaai.v40i37.40366}
+}
+```
